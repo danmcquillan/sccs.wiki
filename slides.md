@@ -1,1 +1,1 @@
-* [[week 1 slides|Week1slides]]
+* [[week 1 slides|week_1_slides]]
