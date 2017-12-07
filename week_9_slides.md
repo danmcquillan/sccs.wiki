@@ -4,7 +4,7 @@
 * citizen science
 * peer assessment: feedback
 * netvizz
-* mapping?
+* 3rd year assessment: technical criteria
 
 ## sensors
 
@@ -155,12 +155,12 @@ pepys noise
 
 ![aircasting](http://graphics8.nytimes.com/images/2013/06/04/science/04POLL/04POLL-articleInline.jpg)
 
-* VIDEO
-* (http://aircasting.org/)
-* (http://aircasting.org/about)
-* health
-* LEDs
-* hackerspace
+* VIDEO + demo
+* http://aircasting.org/
+* http://www.takingspace.org/make-your-own-aircasting-particle-monitor/
+* http://www.takingspace.org/airbeam-technical-specifications-operation-performance/
+
+/ airbeam demo / 
 
 ## safecast
 
