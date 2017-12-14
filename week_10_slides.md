@@ -106,7 +106,9 @@ http://www.theverge.com/2016/11/23/13718768/uk-surveillance-laws-explained-inves
 
 * http://arxiv.org/abs/1504.06093
 
-
+*  Corporate surveillance, digital tracking, big data & privacy
+How thousands of companies are profiling, categorizing, rating and affecting the lives of billions 
+https://media.ccc.de/v/33c3-8414-corporate_surveillance_digital_tracking_big_data_privacy
 
 ## break
 
